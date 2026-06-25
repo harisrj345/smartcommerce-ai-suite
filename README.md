@@ -10,6 +10,15 @@
 
 ---
 
+## 📖 Project Description
+
+**SmartCommerce AI Suite** is a unified automation dashboard designed to streamline operations for modern e-commerce businesses. Launching new products and resolving support tickets are two of the most time-consuming tasks in e-commerce. This suite solves both problems using State-of-the-Art Generative AI:
+
+*   **AI Product Launch Swarm**: Automates the creation of marketing campaigns. Instead of manually conducting market research, writing SEO meta details, and scripting social media posts, a sequence of collaborative AI agents performs these tasks in under 10 seconds.
+*   **LangGraph Support Bot**: Acts as a first-line customer support representative. It automatically evaluates ticket intent using Gemini, enforces a strict 14-day refund window, logs audit decisions to an SQLite database, and resolves general customer queries.
+
+---
+
 ## ⚡ System Architecture
 
 SmartCommerce AI Suite is architected with a decoupled structure separating a high-performance **FastAPI backend** running Gemini-powered workflows from a responsive **React (Vite) frontend** detailed with glassmorphic cards, global notification toasts, and Recharts metrics dashboards.
